@@ -261,6 +261,7 @@ $ pytest -m semana2 -q
 - `.github/workflows/entrega.yml` contiene únicamente el pipeline de la semana 2, que instala dependencias y ejecuta `pytest -m semana2`.
 - Verificación local previa al push: `pytest -m semana2 -q` → **17 passed**.
 
-<img width="2508" height="692" alt="image" src="https://github.com/user-attachments/assets/db938739-b7f4-4700-80c6-8d0f9d5f3819" />
+<img width="1338" height="687" alt="image" src="https://github.com/user-attachments/assets/ba139b8c-2d06-40a4-a56d-7b05c7b5006d" />
+
 
 
