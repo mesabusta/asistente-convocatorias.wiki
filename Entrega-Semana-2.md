@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Reflexión y diagrama actualizado
+## 1. Reflexión y diagrama 
 
 ### Diagrama coherente con la implementación
 
@@ -261,6 +261,6 @@ $ pytest -m semana2 -q
 - `.github/workflows/entrega.yml` contiene únicamente el pipeline de la semana 2, que instala dependencias y ejecuta `pytest -m semana2`.
 - Verificación local previa al push: `pytest -m semana2 -q` → **17 passed**.
 
-![Pipeline de la semana 2 en verde](ruta-a-la-captura.png)
+<img width="2508" height="692" alt="image" src="https://github.com/user-attachments/assets/db938739-b7f4-4700-80c6-8d0f9d5f3819" />
 
-> ⚠️ Reemplazar por la captura real de la pestaña Actions con el workflow en verde (debe verse el nombre del workflow, el commit y el check).
+
